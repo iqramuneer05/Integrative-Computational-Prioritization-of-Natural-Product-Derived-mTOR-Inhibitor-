@@ -1,0 +1,9 @@
+receptor = mtor.pdbqt
+center_x = 51.899
+center_y = 0.624
+center_z = -52.275
+size_x = 35
+size_y = 35
+size_z = 35
+num_modes = 20
+exhaustiveness = 16
